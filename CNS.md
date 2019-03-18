@@ -22,15 +22,18 @@ cns = CNS()
 Uma breve descrição dos métodos presentes na classe de CNS.
 
 ### generate
-Esse método gera um CNS aleatório e o retorna em formato de `string` de 15 caracteres.
+Esse método retorna um CNS aleatório válido (`string`). Possui o parâmetro `mask: bool = False`, que quando definido como `True` modifica a `string` de retorno, de forma que o CNS fique com a máscara de documento (exemplo: `000 1111 2222 3333`).
 ```py
 new_cns = cns.generate()
+
+new_cns_mask = cns.generate(mask=True) # Ou apenas cns.generate(True)
 ```
 
 ### validate
 Esse método serve para verificar se um CNS é válido ou não. Retorna `True` ou `False`.
 ```py
 cns.validate('012345678901234')
+cns.validate('012 3456 7890 1234')
 ```
 
 
