@@ -24,15 +24,19 @@ cpf = CPF()
 Uma breve descrição dos métodos presentes na classe de CPF.
 
 ### generate
-Esse método gera um CPF aleatório e o retorna em formato de `string` de 11 caracteres.
+Esse método retorna um CPF aleatório válido (`string`). Possui o parâmetro `mask: bool = False`, que quando definido como `True` modifica a `string` de retorno, de forma que o CPF fique com a máscara de documento (exemplo: `000.111.222-33`).
+
 ```py
 new_cpf = cpf.generate()
-```
+
+new_cpf_mask = cpf.generate(mask=True) # Ou apenas cpf.generate(True)
 
 ### validate
 Esse método serve para verificar se um CPF é válido ou não. Retorna `True` ou `False`.
+
 ```py
 cpf.validate('01234567890')
+cpf.validate('012.345.678-90')
 ```
 
 
