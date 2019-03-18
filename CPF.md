@@ -30,6 +30,7 @@ Esse método retorna um CPF aleatório válido (`string`). Possui o parâmetro `
 new_cpf = cpf.generate()
 
 new_cpf_mask = cpf.generate(mask=True) # Ou apenas cpf.generate(True)
+```
 
 ### validate
 Esse método serve para verificar se um CPF é válido ou não. Retorna `True` ou `False`.
