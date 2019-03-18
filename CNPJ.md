@@ -21,7 +21,7 @@ cnpj = CNPJ()
 Uma breve descrição dos métodos presentes na classe de CNPJ.
 
 ### generate
-Esse método retorna um CNPJ aleatório (`string`). Possui o parâmetro `mask: bool = False`, que quando definido como `True` modifica a `string` de retorno, de forma que o CNPJ fique com a máscara de documento (exemplo: `00.111.222/3333-44`).
+Esse método retorna um CNPJ aleatório válido (`string`). Possui o parâmetro `mask: bool = False`, que quando definido como `True` modifica a `string` de retorno, de forma que o CNPJ fique com a máscara de documento (exemplo: `00.111.222/3333-44`).
 ```py
 new_cnpj = cnpj.generate()
 
